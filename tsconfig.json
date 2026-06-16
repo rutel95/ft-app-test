@@ -1,0 +1,9 @@
+{
+  "extends": "./node_modules/@react-native/typescript-config/tsconfig.json",
+  "compilerOptions": {
+    "strict": true,
+    "types": ["jest", "react", "react-native"]
+  },
+  "include": ["src", "__tests__", "jest.setup.ts"],
+  "exclude": ["node_modules"]
+}

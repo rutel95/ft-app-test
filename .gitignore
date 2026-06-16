@@ -1,0 +1,29 @@
+node_modules/
+
+# React Native
+android/local.properties
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/.cxx/
+android/app/build/
+ios/Pods/
+ios/build/
+
+# Metro / test artifacts
+.metro-cache/
+coverage/
+
+# Local toolchain downloads
+.tools/
+.toolchains/
+
+# Local AI/BMad workspace artifacts
+.history/
+.agents/
+_bmad/
+_bmad-output/
+_release/
+
+# OS / editor
+.DS_Store
